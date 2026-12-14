@@ -42,8 +42,8 @@ KE2058 Keyes Brick 8x8点阵模块采用HT16K33驱动芯片，可以高效地控
 ### 连接示例
 1. 将模块的 VCC 引脚连接到 Arduino 的 5V 引脚。
 2. 将模块的 GND 引脚连接到 Arduino 的 GND 引脚。
-3. 将模块的 SDA 引脚连接到 Arduino  引脚。
-4. 将模块的 SCL 引脚连接到 Arduino 引脚。
+3. 将模块的 SDA 引脚连接到 Arduino  引脚A4。
+4. 将模块的 SCL 引脚连接到 Arduino 引脚A5。
 
 ---
 
